@@ -11,7 +11,7 @@ interfaces/forms, where a user enters an IBAN and you automatically fill out
 the bank name and BIC fields.
 
 This library is not an IBAN validator itself. If you require validation,
-please refer to the main project. [IBANTools-Germany](https://baumerdev.github.io/ibantools-germany/).
+please refer to the main project. [IBANTools-Germany](https://github.com/baumerdev/ibantools-germany).
 
 > _Version 2.2603.* includes data from 2026-09-07 to 2026-12-06, as well as from 2026-12-07 to 2027-03-07. Validation will be based on the data that is valid according to your system time (data changes at midnight CET on 2026-12-07)._
 
