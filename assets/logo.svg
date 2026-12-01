@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="BankData-Germany">
+  <title>BankData-Germany</title>
+  <rect width="256" height="256" rx="52" fill="#FFFFFF"/>
+  <rect x="2" y="2" width="252" height="252" rx="50" fill="none" stroke="#E2E8F0" stroke-width="4"/>
+  <path d="M4.88 226 H86 V256 H52 A52 52 0 0 1 4.88 226 Z" fill="#000000"/>
+  <rect x="85" y="226" width="86" height="30" fill="#DD0000"/>
+  <path d="M170 226 H251.12 A52 52 0 0 1 204 256 H170 Z" fill="#FFCE00"/>
+  <!-- bank building -->
+  <g fill="#0F172A">
+    <path d="M120 34 L208 78 L32 78 Z" stroke="#0F172A" stroke-width="10" stroke-linejoin="round"/>
+    <rect x="32" y="88" width="176" height="10" rx="3"/>
+    <rect x="47" y="106" width="20" height="58" rx="3"/>
+    <rect x="89" y="106" width="20" height="58" rx="3"/>
+    <rect x="131" y="106" width="20" height="58" rx="3"/>
+    <rect x="173" y="106" width="20" height="58" rx="3"/>
+    <rect x="28" y="172" width="184" height="14" rx="4"/>
+  </g>
+  <circle cx="120" cy="64" r="7" fill="#FFCE00"/>
+  <!-- data badge -->
+  <circle cx="190" cy="168" r="38" fill="#FFCE00" stroke="#FFFFFF" stroke-width="8"/>
+  <g fill="none" stroke="#0F172A" stroke-width="6" stroke-linecap="round">
+    <ellipse cx="190" cy="150" rx="17" ry="6"/>
+    <path d="M173 150 v34 a17 6 0 0 0 34 0 v-34"/>
+    <path d="M173 162 a17 6 0 0 0 34 0"/>
+    <path d="M173 173 a17 6 0 0 0 34 0"/>
+  </g>
+</svg>

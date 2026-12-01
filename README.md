@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.svg" alt="BankData-Germany logo" width="128" height="128"></p>
+
 # BankData-Germany: Data and BIC Validator for German Banks.
 
 ![CI: Lint, test and build](https://github.com/baumerdev/bankdata-germany/workflows/Lint,%20test%20and%20build/badge.svg)
